@@ -32,9 +32,9 @@ Predict on test data, plot actual vs. predicted prices.
 
 ## PROGRAM
 
-### Name :Aadhithya V
+### Name : Girishva K
 
-### Register Number:212225040002
+### Register Number:212225040094
 
 ```
 
